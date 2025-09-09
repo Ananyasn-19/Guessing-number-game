@@ -7,3 +7,7 @@
   #print high
 # else 
 # print u guessed it right
+
+
+import random
+number_to_guess = random.randint(1,100)

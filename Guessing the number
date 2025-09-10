@@ -11,3 +11,16 @@
 
 import random
 number_to_guess = random.randint(1,100)
+while(True):
+        
+    try:
+        guess = int(input("Enther the number"))
+        if(guess>number_to_guess):
+            print("too high")
+        elif(guess<number_to_guess):
+            print("too low")
+        else:
+            print("Congratulations you guessed it right")
+            break
+    except:
+        print("Enter valid number")
